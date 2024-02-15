@@ -79,6 +79,7 @@
 ## Milestone
 | Responsibilities | Collaborators |
 | -------- | ------- |
+| Inherits from Notification  | Notification |
 | Check for milestone conditions  |  |
 | Send milestone to event organizer  | Event, Organizer |
 
