@@ -1,10 +1,10 @@
 # Screen Descriptions
 
 <p align="middle">
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/215ce37a-701f-422c-97d7-b8385f8b51a5" width = "225" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/04423ca4-95e0-43cd-9fcc-006274336812" width = "225" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/c1352fad-b9d2-4e4c-bf40-4a2e86deb5c2" width = "225" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/300c0a8e-115c-44ce-ab94-7d1c3f476745" width = "225" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/215ce37a-701f-422c-97d7-b8385f8b51a5" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/04423ca4-95e0-43cd-9fcc-006274336812" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/c1352fad-b9d2-4e4c-bf40-4a2e86deb5c2" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/300c0a8e-115c-44ce-ab94-7d1c3f476745" width = "200" />
 </p>
 
 
@@ -14,25 +14,25 @@
 <p align="middle">
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/f7f3557a-79d7-4650-b24d-56d17c747a18" width = "200" />
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/4354aba0-66f5-418e-8767-5b3adb699190" width = "200" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/985146e5-5429-4aa3-880c-4c8a19320dff" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/8b9a92dc-c3e0-4db1-a01e-a8d1cdd674bb" width = "300" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/985146e5-5429-4aa3-880c-4c8a19320dff" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/8b9a92dc-c3e0-4db1-a01e-a8d1cdd674bb" width = "200" />
 </p>
 
 
 ***
 
 <p align="middle">
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/34623105-e953-48ca-ae9a-d63da97ebd1a" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/1a6ea9b0-6e8f-4eb3-b143-442865f10d0b" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/130077a6-43d8-4d5e-a9c8-b278ac542e3d" width = "300" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/34623105-e953-48ca-ae9a-d63da97ebd1a" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/1a6ea9b0-6e8f-4eb3-b143-442865f10d0b" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/130077a6-43d8-4d5e-a9c8-b278ac542e3d" width = "200" />
 </p>
 
 
 ***
 
 <p align="middle">
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/391b56a8-f38d-418b-a731-b59612423a48" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/592b4a20-0af0-46f7-8549-b81e4890b3b9" width = "300" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/391b56a8-f38d-418b-a731-b59612423a48" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/592b4a20-0af0-46f7-8549-b81e4890b3b9" width = "200" />
 </p>
 
 
