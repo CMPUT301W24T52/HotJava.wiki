@@ -11,8 +11,8 @@
 | -------- | ------- |
 | Inherits from User  | User |
 | Scan QR Code to check in | QRCode  |
-| Store a list of saved events | Event |
-| Query and display a list of notifications from the stored events | Event, Alert |
+| Store a list of saved and checked-in events | Event |
+| Query and display a list of notifications from the stored events | Event, Announcement |
 
 ## Organizer
 | Responsibilities | Collaborators |
@@ -28,6 +28,7 @@
 ## Admin
 | Responsibilities | Collaborators |
 | -------- | ------- |
+| Inherits from User  | User |
 | Remove events, profiles, images  | Event, Image, User |
 | Browse events, profiles, images  | Event, Image, User |
 
@@ -36,23 +37,26 @@
 | -------- | ------- |
 | Maintain event details |  |
 | Generate and validate QR codes | QRCode |
-| Keep track of attendee check-ins | Attendee |
-| Store associated announcements | Image |
-| Store poster  | Image |
+| Keep track of and view attendee check-ins | Attendee, Organizer |
+| Store and display associated announcements | Image |
+| Store and display poster  | Image |
 | Reference to organizer who created the event | Organizer |
+| Generate map with attendee locations | Map, Organizer, Attendee |
 
 ## Image
 | Responsibilities | Collaborators |
 | -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| Create image instance to be stored with other class instances | Event, User |
+| Add Image | Event, User |
+| Delete Image  | Event, User |
+| Generate image based on name | Attendee |
 
 ## QR Code
 | Responsibilities | Collaborators |
 | -------- | ------- |
 | Generate unique QR code  | Event |
 | Validate scanned QR code | Event, Attendee |
+| Return a list of previously generated QR codes | Event, Organizer |
 
 ## Map
 | Responsibilities | Collaborators |
@@ -70,9 +74,11 @@
 | Responsibilities | Collaborators |
 | -------- | ------- |
 | Inherits from Notification  | Notification |
+| Send message to checked-in attendees | Event, Attendees |
 
 ## Milestone
 | Responsibilities | Collaborators |
 | -------- | ------- |
 | Check for milestone conditions  |  |
+| Send milestone to event organizer  | Event, Organizer |
 
