@@ -1,10 +1,10 @@
 # Screen Descriptions
 
 <p align="middle">
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/215ce37a-701f-422c-97d7-b8385f8b51a5" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/04423ca4-95e0-43cd-9fcc-006274336812" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/c1352fad-b9d2-4e4c-bf40-4a2e86deb5c2" width = "300" />
-<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/300c0a8e-115c-44ce-ab94-7d1c3f476745" width = "300" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/215ce37a-701f-422c-97d7-b8385f8b51a5" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/04423ca4-95e0-43cd-9fcc-006274336812" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/c1352fad-b9d2-4e4c-bf40-4a2e86deb5c2" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/300c0a8e-115c-44ce-ab94-7d1c3f476745" width = "200" />
 </p>
 
 
