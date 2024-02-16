@@ -35,4 +35,8 @@
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/592b4a20-0af0-46f7-8549-b81e4890b3b9" width = "200" />
 </p>
 
+# Attendee Storyboard Sequence
+![Attendee Case Flow (3)](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/f191c8c6-6653-4bb9-9355-70efe78c039f)
+
+
 
