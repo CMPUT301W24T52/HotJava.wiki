@@ -40,5 +40,10 @@
 ![Attendee Case Flow (5)](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/c5caf06d-8c64-4bae-bee4-70737ecdb0e3)
 
 
+# Organizer Storyboard Sequence
+<img width="6056" alt="Organisers Screen - submission (4)" src="https://github.com/CMPUT301W24T52/HotJava/assets/92654658/dfc72028-de24-4718-869b-ac1d499cdb0c">
 
+
+# Admin Storyboard Sequence
+![admin - submission](https://github.com/CMPUT301W24T52/HotJava/assets/92654658/5775087e-b339-450e-b094-fc353fce8a14)
 
