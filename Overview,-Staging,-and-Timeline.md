@@ -48,7 +48,7 @@ timeline
 # Gantt Timeline
 Subject to change
 
-### Legend ###
+******Legend****** <br>
 Red: Critical <br>
 Light Grey: Done <br>
 Blue: Active <br>
