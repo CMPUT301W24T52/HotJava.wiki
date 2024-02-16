@@ -37,7 +37,8 @@
 </p>
 
 # Attendee Storyboard Sequence
-![Attendee Case Flow (3)](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/f191c8c6-6653-4bb9-9355-70efe78c039f)
+![Attendee Case Flow (5)](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/c5caf06d-8c64-4bae-bee4-70737ecdb0e3)
+
 
 
 
