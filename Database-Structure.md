@@ -16,6 +16,13 @@
 
 >`Title` "Music Concert" _(string)_
 
+>`SignedUpUsers` _(array)_
+
+
+                 `0` User id
+
+                 `1` User id
+
 
 # Users
 
@@ -75,4 +82,4 @@
 
 # NOTES
 
-* 
+* User id <==> Device id
