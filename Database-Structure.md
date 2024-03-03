@@ -16,15 +16,6 @@
 
 >`Title` "Music Concert" _(string)_
 
->`SignedUpList` _(collection)_
-
-               **Device id(Document)**
-
-                 `Location` [0° N, 0° E] _(geopoint)_
-
-                 `Name` "Deep" _(string)_
-
-                `User id` "Device id" _(string)_
 
 # Users
 
@@ -39,6 +30,13 @@
 > `Name` "Mahek Kaneria"_(string)_
 
 > `Profile Picture` "" _(string)_
+
+>`SignedUpEvents` _(array)_
+
+
+                 `0` Event id
+
+                 `1` Event id
 
 
 # Notifications
@@ -59,12 +57,6 @@
 
 > `Receiver id` "Only use when its milestone" _(string)_
 
->`SignedUpList` _(array)_
-
-
-                 `0` Events>Document>SignedUpUser>Device id1
-
-                 `1` Events>Document>SignedUpUser>Device id2
 
 
 # QR Codes
