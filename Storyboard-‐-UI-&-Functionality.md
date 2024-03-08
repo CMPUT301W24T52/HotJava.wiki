@@ -47,3 +47,9 @@
 # Admin Storyboard Sequence
 ![admin - submission](https://github.com/CMPUT301W24T52/HotJava/assets/92654658/5775087e-b339-450e-b094-fc353fce8a14)
 
+
+# Updated UI
+![ProfileList](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/d1ce5a5e-7333-428b-ba31-ce8cc6747425)
+![admin](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/ac1e1985-4779-4b5e-a550-83db5c842be2)
+![Browse Profile](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/0081d50f-aae8-4377-8ed2-e4e8e4bfc33e)
+![Nav Menu](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/f21a8d34-046b-4ae9-aff0-35ff53101d84)
