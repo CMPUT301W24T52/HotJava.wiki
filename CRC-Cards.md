@@ -36,20 +36,21 @@
 | Responsibilities | Collaborators |
 | -------- | ------- |
 | Maintain event details |  |
-| Generate and validate QR codes | QRCode |
+| Store generated QR Codes | QRCode |
 | Keep track of and view attendee check-ins | Attendee, Organizer |
 | Store and display associated announcements | Image |
 | Store and display poster  | Image |
 | Reference to organizer who created the event | Organizer |
 | Generate map with attendee locations | Map, Organizer, Attendee |
 
-## Image
+## CreateEventActivity
 | Responsibilities | Collaborators |
 | -------- | ------- |
-| Create image instance to be stored with other class instances | Event, User |
-| Add Image | Event, User |
-| Delete Image  | Event, User |
-| Generate image based on name | Attendee |
+| Display UI elements to populate event information |  |
+| Enable selecting the start date and end date using dialogs |  |
+| Enable the user to generate or choose a previously used QR Code | QR Code |
+| Enable to user to add a poster to the Event |  |
+| Handles the creation of the event and the posting to the database | Event, QR Code, User |
 
 ## QR Code
 | Responsibilities | Collaborators |
