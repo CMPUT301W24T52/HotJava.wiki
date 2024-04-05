@@ -36,7 +36,7 @@
 | Responsibilities | Collaborators |
 | -------- | ------- |
 | Maintain event details |  |
-| Store generated QR Codes | QRCode |
+| Store generated checkin and promotion QR Codes | QRCode |
 | Keep track of and view attendee check-ins | Attendee, Organizer |
 | Store and display associated announcements | Image |
 | Store and display poster  | Image |
@@ -55,9 +55,8 @@
 ## QR Code
 | Responsibilities | Collaborators |
 | -------- | ------- |
-| Generate unique QR code  | Event |
+| Generate and return QR code from input string  | Event |
 | Validate scanned QR code | Event, Attendee |
-| Return a list of previously generated QR codes | Event, Organizer |
 
 ## Map
 | Responsibilities | Collaborators |
