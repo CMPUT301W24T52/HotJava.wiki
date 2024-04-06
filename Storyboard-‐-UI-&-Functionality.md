@@ -56,5 +56,6 @@
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/2c20b403-f861-45bb-9c77-7736e75a5d94" width = "200" />
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/1e288efb-a340-4e61-b301-55fc6a1211da" width = "200" />
 <img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/a2aa2218-8c35-46b6-ab2d-3672c9742808" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/583a124d-d64b-44e0-ba97-5ab97beedcd7" width = "200" />
 </p>
 
