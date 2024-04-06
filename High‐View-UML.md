@@ -1,4 +1,6 @@
-<img width="634" alt="Screenshot 2024-03-08 at 12 29 50 PM" src="https://github.com/CMPUT301W24T52/HotJava/assets/97006502/3fb95325-1430-499a-ab08-f27ae935804b">
-
-![image](https://github.com/CMPUT301W24T52/HotJava/assets/113569080/96df8118-d5e7-4ce1-9982-631db0a1be7b)
+<p align="middle">
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/38e7587f-76e0-4b2a-98a3-36780c388a0f" width = "1500" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/1ff616fe-c894-4f2f-94b7-678dbd8b12f2" width = "1500" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/f1f12e6e-2a73-4612-a4d5-fe7d54d9b727" width = "1500" />
+</p>
 
