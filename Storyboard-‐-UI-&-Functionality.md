@@ -50,4 +50,11 @@
 
 # Updated UI
 ![Untitled](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/dee82f9e-6583-42a8-98f8-34e04fd6c983)
+<p align="middle">
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/d490fe63-cc38-442e-a687-92a923b07d44" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/0f3a2b00-5d5e-4945-bdec-820a1edc7764" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/2c20b403-f861-45bb-9c77-7736e75a5d94" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/1e288efb-a340-4e61-b301-55fc6a1211da" width = "200" />
+<img src="https://github.com/CMPUT301W24T52/HotJava/assets/113569080/a2aa2218-8c35-46b6-ab2d-3672c9742808" width = "200" />
+</p>
 
