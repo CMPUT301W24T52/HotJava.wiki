@@ -73,3 +73,49 @@ gantt
     
     
 ```
+## Week 1
+Design/UI of the following activities:
+* Database
+* Home page
+* Create event activity
+* Profile page
+* Event details page
+
+## Week 2
+Starting functionality coding for the following activities:
+* Home page
+* Create event activity
+* Profile page
+* Event details page
+
+## Week 3: HALFWAY CHECKPOINT
+Finishing functionality of the following:
+* Home page
+* Create event activity
+* Profile page
+* Event details page
+* Notifications
+* Milestones
+
+## Week 4: READING WEEK
+
+## Week 5
+* Componetizing the main activity
+* Integrating the profile and event pages
+* Uniform DB functionality across app
+
+## Week 6
+* Finishing database integration (posters, profile pictures)
+* Adding admin functionality
+* Geolocation enabling
+
+## Week 7
+* Finalizing integration between all activities
+* Fixing bugs
+* Finishing homepage search functionality, & signed up/organized event activities
+* Finishing admin functionality
+
+## Week 8: DUE DATE
+* Adding unit and intent tests
+* Javadocs
+* More bug fixes
