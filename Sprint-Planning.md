@@ -59,8 +59,9 @@ gantt
 	Geolocation Integration   : GI, after GF, 2d
 	
     section Testing <br> (Minor Changes and Revisions)
-    HomePage Testing         :          HT, after CMA, 5d
+    HomePage Testing         :          HT, after CMA, 10d
     Db Testing               :          DBT, after UFA, 5d
+    Bug Fixes and Code Wrap-ups :       BFCW, after CMA, 2024-04-05
 
 	Geolocation Testing      : GT, after GI, 5d
     
