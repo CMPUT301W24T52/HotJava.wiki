@@ -37,15 +37,16 @@
 </p>
 
 # Attendee Storyboard Sequence
-![Attendee Case Flow (5)](https://github.com/CMPUT301W24T52/HotJava/assets/139416373/c5caf06d-8c64-4bae-bee4-70737ecdb0e3)
+<img width="3554" alt="Attendee Case Flow - submission (1)" src="https://github.com/CMPUT301W24T52/HotJava/assets/92654658/0105ca53-2de7-45b7-8b6a-c1629acaf90e">
 
 
 # Organizer Storyboard Sequence
-<img width="6056" alt="Organisers Screen - submission (4)" src="https://github.com/CMPUT301W24T52/HotJava/assets/92654658/dfc72028-de24-4718-869b-ac1d499cdb0c">
+<img width="6056" alt="Organisers Screen - submission" src="https://github.com/CMPUT301W24T52/HotJava/assets/92654658/f8dc3e8d-15a4-48d6-bf00-0d3e0d464bfa">
+
 
 
 # Admin Storyboard Sequence
-![admin - submission](https://github.com/CMPUT301W24T52/HotJava/assets/92654658/5775087e-b339-450e-b094-fc353fce8a14)
+<img width="3959" alt="admin - submission" src="https://github.com/CMPUT301W24T52/HotJava/assets/92654658/f2cffdb7-492b-4970-9516-3c359c3914fe">
 
 
 # Updated UI
